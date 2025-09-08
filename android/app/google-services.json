@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033184122215",
+    "project_id": "organicstore002",
+    "storage_bucket": "organicstore002.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033184122215:android:3d84f450f303484e134bc2",
+        "android_client_info": {
+          "package_name": "BioArableOrganix.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJVV87zjsvJs-_mVDQFZ7VZmYJcXisqEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
